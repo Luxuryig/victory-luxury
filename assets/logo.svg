@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b12"/>
+      <stop offset="1" stop-color="#1a1424"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9962e"/>
+      <stop offset="0.35" stop-color="#e9c46a"/>
+      <stop offset="0.5" stop-color="#fff4cf"/>
+      <stop offset="0.65" stop-color="#e9c46a"/>
+      <stop offset="1" stop-color="#c9962e"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="goldStatic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1c1"/>
+      <stop offset="1" stop-color="#c9962e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9c46a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e9c46a"/>
+      <stop offset="1" stop-color="#e9c46a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9c46a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e9c46a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="260" rx="22" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="897" height="257" rx="21" fill="none" stroke="#e9c46a" stroke-opacity="0.35"/>
+
+  <!-- drifting sparkles -->
+  <g fill="#fff4cf">
+    <circle cx="90" cy="60" r="1.6"><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="48" r="1.8"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="210" r="1.4"><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="200" r="1.5"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="35" r="1.2"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="228" r="1.3"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="1.1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- crown with a pulsing halo -->
+  <circle cx="450" cy="62" r="46" fill="url(#halo)">
+    <animate attributeName="r" values="40;52;40" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(450 64)" filter="url(#glow)">
+    <path d="M-34 14 L-40 -18 L-18 0 L0 -26 L18 0 L40 -18 L34 14 Z" fill="url(#goldStatic)"/>
+    <rect x="-34" y="16" width="68" height="8" rx="3" fill="url(#goldStatic)"/>
+    <circle cx="-40" cy="-20" r="4" fill="#fff1c1"/>
+    <circle cx="0" cy="-29" r="4.5" fill="#fff1c1"/>
+    <circle cx="40" cy="-20" r="4" fill="#fff1c1"/>
+    <circle cx="0" cy="6" r="4" fill="#b23a48"/>
+    <animateTransform attributeName="transform" type="translate" values="450 66; 450 60; 450 66" dur="3s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- wordmark with a moving shine -->
+  <text x="450" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="700" letter-spacing="10" fill="url(#gold)" filter="url(#glow)">VICTORY</text>
+  <text x="450" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="22" fill="#e9c46a" opacity="0.9">LUXURY</text>
+
+  <!-- underline sweeping in -->
+  <rect x="250" y="228" width="400" height="2" fill="url(#line)">
+    <animate attributeName="width" values="0;400;400" keyTimes="0;0.4;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="450;250;250" keyTimes="0;0.4;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

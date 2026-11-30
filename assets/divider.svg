@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9c46a" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#e9c46a"/>
+      <stop offset="0.5" stop-color="#fff4cf"/>
+      <stop offset="0.55" stop-color="#e9c46a"/>
+      <stop offset="1" stop-color="#e9c46a" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0; 0.6 0; -0.6 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5" width="900" height="2" rx="1" fill="url(#g)"/>
+  <circle cx="450" cy="6" r="4" fill="#e9c46a"><animate attributeName="r" values="3;5;3" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>
