@@ -68,7 +68,7 @@
 > [!IMPORTANT]
 > No game files are included. You need **your own dump** of the game: the folder with `game_scarlett_master.exe`.
 
-1. **Download** this repository (Code → Download ZIP) and unzip it.
+1. **Download [VIctory-Luxury-v1.0.zip](https://github.com/Luxuryig/victory-luxury/releases/latest)** from Releases and unzip it.
 2. **Double-click `Install.cmd`**. Run it normally, not as administrator.
 3. Answer the questions, and give it **your game folder** when asked.
 4. **Double-click `Play.cmd`** to play. Press **F1** in game for the settings.
